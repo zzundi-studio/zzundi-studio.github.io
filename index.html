@@ -11,22 +11,38 @@
   @media (prefers-color-scheme: dark) { body { background: #1b1e23; color: #f2efe8; } a { color: #8cb4ff; } }
   main { max-width: 640px; margin: 0 auto; padding: 56px 20px; }
   h1 { font-size: 28px; letter-spacing: 0.08em; margin: 0 0 32px; }
-  ul { list-style: none; padding: 0; margin: 0; }
-  li { padding: 14px 0; border-top: 1px solid rgba(128,128,128,0.25); }
+  ol { list-style: none; padding: 0; margin: 0; counter-reset: app; }
+  li { display: grid; grid-template-columns: 2.2em 1fr; gap: 8px; padding: 14px 0; border-top: 1px solid rgba(128,128,128,0.25); }
   li:last-child { border-bottom: 1px solid rgba(128,128,128,0.25); }
+  li::before { counter-increment: app; content: counter(app, decimal-leading-zero); opacity: 0.45; font-variant-numeric: tabular-nums; }
   b { display: block; font-size: 19px; }
   small { opacity: 0.7; }
+  small a { margin-left: 6px; }
   footer { margin-top: 40px; font-size: 14px; opacity: 0.6; }
 </style>
 </head>
 <body><main>
 <h1>ZZUNDI Studio</h1>
-<ul>
-  <li><a href="/ddakji/"><b>커피딱지 Coffee Ddakji</b></a><small>오늘 커피는 누가 쏠까? · 1:1 딱지치기 · 준비 중 · Web</small></li>
-  <li><a href="/brickrogue/"><b>Psychic Bricks</b></a><small>초능력 벽돌깨기 · iOS · <a href="/brickrogue/privacy.html">Privacy</a></small></li>
-  <li><a href="/murim/"><b>Third-Rate Swordsman</b></a><small>삼류검객 · iOS · <a href="/murim/privacy.html">Privacy</a></small></li>
-  <li><a href="/dodgebug/"><b>Dodgebug: Ladybug Dash</b></a><small>iOS · <a href="/dodgebug/privacy.html">Privacy</a></small></li>
-</ul>
-<footer>zzundi.studio@gmail.com</footer>
+<ol id="apps"></ol>
+<footer id="contact"></footer>
+<script>
+fetch('apps.json').then(r => r.json()).then(d => {
+  const ko = (navigator.language || '').toLowerCase().startsWith('ko');
+  const pick = o => (ko ? o.ko : o.en) || o.en || o.ko;
+  const label = { web: 'Web', ios: 'iOS', android: 'Android' };
+  const st = { live: '', wip: ko ? '준비 중' : 'Coming soon', 'in-review': ko ? '심사 중' : 'In review', 'ready-to-submit': ko ? '출시 준비' : 'Coming soon' };
+  const ol = document.getElementById('apps');
+  for (const a of d.apps.filter(a => a.status !== 'cancelled')) {
+    const li = document.createElement('li');
+    const href = a.url || (a.appStoreId ? `https://apps.apple.com/app/id${a.appStoreId}` : a.support || '#');
+    const bits = [pick(a.tagline), label[a.type] || a.type, st[a.status]].filter(Boolean).join(' · ');
+    const links = [a.support ? `<a href="${a.support}">Support</a>` : '', a.privacy ? `<a href="${a.privacy}">Privacy</a>` : ''].join('');
+    li.innerHTML = `<span></span><div><a href="${href}"><b>${pick(a.name)}</b></a><small>${bits}${links}</small></div>`;
+    li.querySelector('span').remove();
+    ol.appendChild(li);
+  }
+  document.getElementById('contact').textContent = d.studio.email;
+});
+</script>
 </main></body>
 </html>

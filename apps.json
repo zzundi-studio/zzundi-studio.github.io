@@ -1,0 +1,123 @@
+{
+  "studio": {
+    "name": "ZZUNDI Studio",
+    "email": "zzundi.studio@gmail.com",
+    "site": "https://zzundi-studio.github.io"
+  },
+  "apps": [
+    {
+      "no": 1,
+      "slug": "onebyme",
+      "name": {
+        "ko": "oneby.me",
+        "en": "oneby.me"
+      },
+      "tagline": {
+        "ko": "카테고리마다 단 하나의 추천",
+        "en": "One pick per category"
+      },
+      "type": "web",
+      "status": "live",
+      "url": "https://oneby.me"
+    },
+    {
+      "no": 2,
+      "slug": "life-timeline",
+      "name": {
+        "ko": "라이프 타임라인",
+        "en": "Life Timeline"
+      },
+      "tagline": {
+        "ko": "",
+        "en": ""
+      },
+      "type": "web",
+      "status": "live",
+      "url": "https://life-timeline.com"
+    },
+    {
+      "no": 3,
+      "slug": "meta-tft",
+      "name": {
+        "ko": "메타 TFT",
+        "en": "Meta TFT"
+      },
+      "tagline": {
+        "ko": "",
+        "en": ""
+      },
+      "type": "web",
+      "status": "live",
+      "url": "https://meta-tft.com"
+    },
+    {
+      "no": 4,
+      "slug": "dodgebug",
+      "name": {
+        "ko": "",
+        "en": "Dodgebug: Ladybug Dash"
+      },
+      "tagline": {
+        "ko": "끌어서 벌레를 피하는 무당벌레",
+        "en": "Brush past bugs, fill the ring, burst"
+      },
+      "type": "ios",
+      "status": "in-review",
+      "appStoreId": "6823127350",
+      "bundle": "com.junho2343.dodgebug",
+      "support": "/dodgebug/",
+      "privacy": "/dodgebug/privacy.html"
+    },
+    {
+      "no": 5,
+      "slug": "murim",
+      "name": {
+        "ko": "삼류검객",
+        "en": "Third-Rate Swordsman"
+      },
+      "tagline": {
+        "ko": "무협 픽셀 서바이버",
+        "en": "A wuxia pixel survivor"
+      },
+      "type": "ios",
+      "status": "in-review",
+      "appStoreId": null,
+      "bundle": "com.junho2343.murim",
+      "support": "/murim/",
+      "privacy": "/murim/privacy.html"
+    },
+    {
+      "no": 6,
+      "slug": "brickrogue",
+      "name": {
+        "ko": "초능력 벽돌깨기",
+        "en": "Psychic Bricks"
+      },
+      "tagline": {
+        "ko": "한 손가락 벽돌깨기 + 로그라이트",
+        "en": "One-finger brick breaker with roguelite perks"
+      },
+      "type": "ios",
+      "status": "ready-to-submit",
+      "appStoreId": "6840018626",
+      "bundle": "com.junho2343.brickrogue",
+      "support": "/brickrogue/",
+      "privacy": "/brickrogue/privacy.html"
+    },
+    {
+      "no": 7,
+      "slug": "ddakji",
+      "name": {
+        "ko": "커피딱지",
+        "en": "Coffee Ddakji"
+      },
+      "tagline": {
+        "ko": "오늘 커피는 누가 쏠까?",
+        "en": "Who buys coffee today?"
+      },
+      "type": "web",
+      "status": "wip",
+      "url": "/ddakji/"
+    }
+  ]
+}

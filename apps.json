@@ -16,11 +16,10 @@
         "ko": "심플하고 빠른 TFT 통계",
         "en": "Simple, fast TFT stats"
       },
-      "platforms": [
-        "web"
-      ],
       "status": "live",
-      "url": "https://meta-tft.com"
+      "platforms": {
+        "web": "https://meta-tft.com"
+      }
     },
     {
       "no": 2,
@@ -33,11 +32,10 @@
         "ko": "내 인생을 한 장에. 연도별 타임라인과 카테고리별 단 하나의 선택",
         "en": "Your life on one page: a year-by-year timeline and one pick per category"
       },
-      "platforms": [
-        "web"
-      ],
       "status": "live",
-      "url": "https://life-timeline.com"
+      "platforms": {
+        "web": "https://life-timeline.com"
+      }
     },
     {
       "no": 3,
@@ -50,14 +48,14 @@
         "ko": "무협 픽셀 서바이버",
         "en": "A wuxia pixel survivor"
       },
-      "platforms": [
-        "ios"
-      ],
       "status": "in-review",
       "appStoreId": "6827106700",
       "bundle": "com.junho2343.murim",
       "support": "/third-rate-swordsman/",
-      "privacy": "/third-rate-swordsman/privacy.html"
+      "privacy": "/third-rate-swordsman/privacy.html",
+      "platforms": {
+        "ios": null
+      }
     },
     {
       "no": 4,
@@ -70,14 +68,14 @@
         "ko": "끌어서 피하는 무당벌레",
         "en": "Drag to dodge, little ladybug"
       },
-      "platforms": [
-        "ios"
-      ],
       "status": "in-review",
       "appStoreId": "6823127350",
       "bundle": "com.junho2343.dodgebug",
       "support": "/dodgebug/",
-      "privacy": "/dodgebug/privacy.html"
+      "privacy": "/dodgebug/privacy.html",
+      "platforms": {
+        "ios": null
+      }
     },
     {
       "no": 5,
@@ -90,14 +88,14 @@
         "ko": "초능력 벽돌깨기",
         "en": "Psychic Bricks"
       },
-      "platforms": [
-        "ios"
-      ],
       "status": "ready-to-submit",
       "appStoreId": "6840018626",
       "bundle": "com.junho2343.brickrogue",
       "support": "/psychic-bricks/",
-      "privacy": "/psychic-bricks/privacy.html"
+      "privacy": "/psychic-bricks/privacy.html",
+      "platforms": {
+        "ios": null
+      }
     },
     {
       "no": 6,
@@ -110,12 +108,11 @@
         "ko": "오늘 커피는 누가 쏠까?",
         "en": "Who buys coffee today?"
       },
-      "platforms": [
-        "web",
-        "ios"
-      ],
       "status": "wip",
-      "url": "/coffee-ddakji/"
+      "platforms": {
+        "web": null,
+        "ios": null
+      }
     }
   ]
 }

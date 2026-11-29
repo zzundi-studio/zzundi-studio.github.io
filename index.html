@@ -31,9 +31,13 @@
   .chip { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 8px; border-radius: 6px; margin: 0 4px 4px 0; }
   .chip.platform { background: #1b1e23; color: #fff; font-weight: 700; }
   @media (prefers-color-scheme: dark) { .chip.platform { background: #f2efe8; color: #1a1433; } }
+  td.plats { white-space: nowrap; width: 1%; padding-right: 18px; }
+  .chip.platform.link { text-decoration: none; }
+  .chip.platform.link:hover { outline: 2px solid currentColor; outline-offset: 1px; }
+  .chip.platform.off { background: transparent; color: var(--dim); border: 1px dashed var(--line); font-weight: 600; }
   td.links { white-space: nowrap; text-align: right; padding-top: 15px; }
-  td.links a { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; margin-left: 6px; color: inherit; }
-  td.links a:hover { text-decoration: none; border-color: currentColor; }
+  a.doc { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; margin: 0 0 6px 6px; color: inherit; text-decoration: none; }
+  a.doc:hover { border-color: currentColor; }
   footer { margin-top: 36px; font-size: 13px; color: var(--dim); }
   header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; }
   header h1 { margin: 0; }
@@ -50,7 +54,8 @@
     header .brand { gap: 10px; }
     header .brand img { width: 40px; height: 40px; }
     .lang-switch { font-size: 12px; white-space: nowrap; }
-    th:nth-child(3), th:nth-child(4), td.chips, td.links { display: none; }
+    th:nth-child(2), th:nth-child(4), td.plats, td.links { display: none; }
+    td.name .mobile a.doc { margin: 0 6px 6px 0; }
     td.name .mobile { display: block; margin-top: 8px; }
     td.ep { width: 3.4em; font-size: 12px; padding-top: 16px; }
     th, td { padding: 12px 6px; }
@@ -69,41 +74,43 @@
   </nav>
 </header>
 <table>
-  <thead><tr><th>No.</th><th>Name</th><th>Platform</th><th></th></tr></thead>
+  <thead><tr id="head"></tr></thead>
   <tbody id="apps"></tbody>
 </table>
 <footer id="contact"></footer>
 <script>
 let lang = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().startsWith('ko') ? 'ko' : 'en');
 let data = null;
+const T = {
+  ko: { no: 'No.', name: '이름', platform: '플랫폼', support: '지원 URL', privacy: '개인정보 처리방침 URL', soon: '준비 중' },
+  en: { no: 'No.', name: 'Name', platform: 'Platform', support: 'Support URL', privacy: 'Privacy Policy URL', soon: 'Coming soon' },
+};
+const PLATFORM = { web: 'Web', ios: 'iOS', android: 'Android' };
+const id = n => 'No.' + String(n).padStart(3, '0');
 
 function render() {
-  const d = data;
-  const ko = lang === 'ko';
+  const t = T[lang];
+  const pick = o => (o && o[lang]) || (o && (o.en || o.ko)) || '';
   document.documentElement.lang = lang;
   for (const b of document.querySelectorAll('.lang-switch button')) b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
-  const pick = o => (o && (ko ? o.ko : o.en)) || (o && (o.en || o.ko)) || '';
-  const L = {
-    platform: { web: 'Web', ios: 'iOS', android: 'Android' },
-  };
-  const chips = (list, cls) => (list || []).map(v => `<span class="chip ${cls}">${L[cls][v] || v}</span>`).join('');
-  const ID_PREFIX = 'No.'; // 제품 번호 표기. 영상 쇼케이스 번호(EP)와 별개
-  const id = n => ID_PREFIX + String(n).padStart(3, '0');
+  document.getElementById('head').innerHTML = `<th>${t.no}</th><th>${t.platform}</th><th>${t.name}</th><th></th>`;
   const tbody = document.getElementById('apps');
   tbody.innerHTML = '';
-  for (const a of d.apps.slice().sort((a, b) => b.no - a.no)) {
-    const href = a.url || (a.appStoreId ? `https://apps.apple.com/app/id${a.appStoreId}` : a.support || '#');
-    const p = chips(a.platforms, 'platform');
-    const ml = (a.support ? `<a class="chip link" href="${a.support}">Support</a>` : '') + (a.privacy ? `<a class="chip link" href="${a.privacy}">Privacy</a>` : '');
+  for (const a of data.apps.slice().sort((x, y) => y.no - x.no)) {
+    const plats = Object.entries(a.platforms || {}).map(([k, url]) =>
+      url ? `<a class="chip platform link" href="${url}">${PLATFORM[k] || k} ↗</a>`
+          : `<span class="chip platform off" title="${t.soon}">${PLATFORM[k] || k}</span>`).join('');
+    const docs = (a.support ? `<a class="doc" href="${a.support}">${t.support}</a>` : '') +
+                 (a.privacy ? `<a class="doc" href="${a.privacy}">${t.privacy}</a>` : '');
     const tr = document.createElement('tr');
     tr.innerHTML =
       `<td class="ep">${id(a.no)}</td>` +
-      `<td class="name"><a href="${href}"><b>${pick(a.name)}</b></a><small>${pick(a.tagline)}</small><span class="mobile">${p} ${ml}</span></td>` +
-      `<td class="chips">${p}</td>` +
-      `<td class="links">${a.support ? `<a href="${a.support}">Support</a>` : ''}${a.privacy ? `<a href="${a.privacy}">Privacy</a>` : ''}</td>`;
+      `<td class="plats">${plats}</td>` +
+      `<td class="name"><b>${pick(a.name)}</b><small>${pick(a.tagline)}</small><span class="mobile">${plats}${docs}</span></td>` +
+      `<td class="links">${docs}</td>`;
     tbody.appendChild(tr);
   }
-  document.getElementById('contact').textContent = d.studio.email;
+  document.getElementById('contact').textContent = data.studio.email;
 }
 
 for (const b of document.querySelectorAll('.lang-switch button')) {

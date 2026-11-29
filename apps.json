@@ -7,51 +7,38 @@
   "apps": [
     {
       "no": 1,
-      "slug": "onebyme",
+      "slug": "meta-tft",
       "name": {
-        "ko": "oneby.me",
-        "en": "oneby.me"
+        "ko": "Meta-TFT",
+        "en": "Meta-TFT"
       },
       "tagline": {
-        "ko": "카테고리마다 단 하나의 추천",
-        "en": "One pick per category"
+        "ko": "TFT 통계, 꼭 필요한 것만 빠르게",
+        "en": "A cleaner Teamfight Tactics stats site — just the essentials, fast"
       },
       "type": "web",
       "status": "live",
-      "url": "https://oneby.me"
+      "url": "https://meta-tft.com",
+      "ep": "EP.001"
     },
     {
       "no": 2,
-      "slug": "life-timeline",
+      "slug": "latara",
       "name": {
-        "ko": "라이프 타임라인",
-        "en": "Life Timeline"
+        "ko": "LATARA",
+        "en": "LATARA"
       },
       "tagline": {
-        "ko": "",
-        "en": ""
+        "ko": "내 인생을 한 페이지에 — 연도별 타임라인과 카테고리별 단 하나의 픽",
+        "en": "Lay out your life on one page: a timeline by topic, plus one favorite pick per category"
       },
       "type": "web",
       "status": "live",
-      "url": "https://life-timeline.com"
+      "url": "https://life-timeline.com",
+      "ep": "EP.002"
     },
     {
       "no": 3,
-      "slug": "meta-tft",
-      "name": {
-        "ko": "메타 TFT",
-        "en": "Meta TFT"
-      },
-      "tagline": {
-        "ko": "",
-        "en": ""
-      },
-      "type": "web",
-      "status": "live",
-      "url": "https://meta-tft.com"
-    },
-    {
-      "no": 4,
       "slug": "dodgebug",
       "name": {
         "ko": "",
@@ -66,10 +53,11 @@
       "appStoreId": "6823127350",
       "bundle": "com.junho2343.dodgebug",
       "support": "/dodgebug/",
-      "privacy": "/dodgebug/privacy.html"
+      "privacy": "/dodgebug/privacy.html",
+      "ep": "EP.003"
     },
     {
-      "no": 5,
+      "no": 4,
       "slug": "murim",
       "name": {
         "ko": "삼류검객",
@@ -81,13 +69,14 @@
       },
       "type": "ios",
       "status": "in-review",
-      "appStoreId": null,
+      "appStoreId": "6827106700",
       "bundle": "com.junho2343.murim",
       "support": "/murim/",
-      "privacy": "/murim/privacy.html"
+      "privacy": "/murim/privacy.html",
+      "ep": "EP.004"
     },
     {
-      "no": 6,
+      "no": 5,
       "slug": "brickrogue",
       "name": {
         "ko": "초능력 벽돌깨기",
@@ -102,10 +91,11 @@
       "appStoreId": "6840018626",
       "bundle": "com.junho2343.brickrogue",
       "support": "/brickrogue/",
-      "privacy": "/brickrogue/privacy.html"
+      "privacy": "/brickrogue/privacy.html",
+      "ep": "EP.005"
     },
     {
-      "no": 7,
+      "no": 6,
       "slug": "ddakji",
       "name": {
         "ko": "커피딱지",
@@ -117,7 +107,24 @@
       },
       "type": "web",
       "status": "wip",
-      "url": "/ddakji/"
+      "url": "/ddakji/",
+      "ep": "EP.006"
+    },
+    {
+      "no": 7,
+      "slug": "onebyme",
+      "name": {
+        "ko": "oneby.me",
+        "en": "oneby.me"
+      },
+      "tagline": {
+        "ko": "카테고리마다 단 하나의 추천",
+        "en": "One pick per category"
+      },
+      "type": "web",
+      "status": "live",
+      "url": "https://oneby.me",
+      "ep": "EP.007"
     }
   ]
 }

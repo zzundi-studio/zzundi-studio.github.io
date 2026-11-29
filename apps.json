@@ -19,15 +19,6 @@
       "platforms": [
         "web"
       ],
-      "languages": [
-        "en",
-        "ko",
-        "ja",
-        "es",
-        "zh-CN",
-        "zh-TW",
-        "pt-BR"
-      ],
       "status": "live",
       "url": "https://meta-tft.com"
     },
@@ -35,7 +26,7 @@
       "no": 2,
       "slug": "latara",
       "name": {
-        "ko": "LATARA",
+        "ko": "라타라",
         "en": "LATARA"
       },
       "tagline": {
@@ -44,15 +35,6 @@
       },
       "platforms": [
         "web"
-      ],
-      "languages": [
-        "en",
-        "ko",
-        "ja",
-        "es",
-        "zh-CN",
-        "zh-TW",
-        "pt-BR"
       ],
       "status": "live",
       "url": "https://life-timeline.com"
@@ -70,12 +52,6 @@
       },
       "platforms": [
         "ios"
-      ],
-      "languages": [
-        "en",
-        "ko",
-        "ja",
-        "zh-CN"
       ],
       "status": "in-review",
       "appStoreId": "6827106700",
@@ -97,12 +73,6 @@
       "platforms": [
         "ios"
       ],
-      "languages": [
-        "en",
-        "ko",
-        "ja",
-        "zh-CN"
-      ],
       "status": "in-review",
       "appStoreId": "6823127350",
       "bundle": "com.junho2343.dodgebug",
@@ -122,12 +92,6 @@
       },
       "platforms": [
         "ios"
-      ],
-      "languages": [
-        "en",
-        "ko",
-        "ja",
-        "zh-CN"
       ],
       "status": "ready-to-submit",
       "appStoreId": "6840018626",
@@ -149,10 +113,6 @@
       "platforms": [
         "web",
         "ios"
-      ],
-      "languages": [
-        "ko",
-        "en"
       ],
       "status": "wip",
       "url": "/coffee-ddakji/"

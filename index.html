@@ -6,42 +6,93 @@
 <title>ZZUNDI Studio</title>
 <meta name="description" content="ZZUNDI Studio — 작은 게임과 도구를 만듭니다.">
 <style>
-  :root { color-scheme: light dark; }
-  body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #fff; color: #1b1e23; }
-  @media (prefers-color-scheme: dark) { body { background: #1b1e23; color: #f2efe8; } a { color: #8cb4ff; } }
-  main { max-width: 640px; margin: 0 auto; padding: 56px 20px; }
-  h1 { font-size: 28px; letter-spacing: 0.08em; margin: 0 0 32px; }
-  ol { list-style: none; padding: 0; margin: 0; counter-reset: app; }
-  li { display: grid; grid-template-columns: 4.2em 1fr; gap: 8px; padding: 14px 0; border-top: 1px solid rgba(128,128,128,0.25); }
-  li:last-child { border-bottom: 1px solid rgba(128,128,128,0.25); }
-  li > span { opacity: 0.45; font-size: 13px; padding-top: 5px; font-variant-numeric: tabular-nums; }
-  b { display: block; font-size: 19px; }
-  small { opacity: 0.7; }
-  small a { margin-left: 6px; }
-  footer { margin-top: 40px; font-size: 14px; opacity: 0.6; }
+  :root { color-scheme: light dark; --line: rgba(128,128,128,0.22); --dim: rgba(128,128,128,0.95); --chip: rgba(128,128,128,0.14); }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #fff; color: #1b1e23; }
+  @media (prefers-color-scheme: dark) { body { background: #16181c; color: #f2efe8; } }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  main { max-width: 920px; margin: 0 auto; padding: 56px 20px; }
+  h1 { font-size: 22px; letter-spacing: 0.12em; margin: 0 0 28px; font-weight: 800; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 14px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; font-weight: 600; color: var(--dim); letter-spacing: 0.08em; text-transform: uppercase; border-bottom-width: 2px; padding-top: 0; white-space: nowrap; }
+  td.ep { font-variant-numeric: tabular-nums; color: var(--dim); white-space: nowrap; width: 4.5em; font-size: 13px; padding-top: 17px; }
+  td.name { min-width: 14em; }
+  td.name b { font-weight: 700; font-size: 16px; }
+  td.name small { display: block; color: var(--dim); margin-top: 2px; }
+  td.chips { white-space: nowrap; }
+  .chip { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 8px; border-radius: 6px; margin: 0 4px 4px 0; }
+  .chip.platform { background: #1b1e23; color: #fff; font-weight: 700; }
+  @media (prefers-color-scheme: dark) { .chip.platform { background: #f2efe8; color: #16181c; } }
+  .chip.lang { border: 1px solid var(--line); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.04em; }
+  td.links { white-space: nowrap; text-align: right; padding-top: 15px; }
+  td.links a { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; margin-left: 6px; color: inherit; }
+  td.links a:hover { text-decoration: none; border-color: currentColor; }
+  footer { margin-top: 36px; font-size: 13px; color: var(--dim); }
+  header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; }
+  header h1 { margin: 0; }
+  .lang-switch { font-size: 13px; color: var(--dim); }
+  .lang-switch button { font: inherit; background: none; border: 0; color: inherit; cursor: pointer; padding: 4px 6px; }
+  .lang-switch button[aria-pressed="true"] { color: inherit; font-weight: 700; color: #1b1e23; }
+  @media (prefers-color-scheme: dark) { .lang-switch button[aria-pressed="true"] { color: #f2efe8; } }
+  @media (max-width: 720px) {
+    th:nth-child(3), th:nth-child(4), td.chips { display: none; }
+    td.name .mobile { display: block; margin-top: 8px; }
+  }
+  .mobile { display: none; }
 </style>
 </head>
 <body><main>
-<h1>ZZUNDI Studio</h1>
-<ol id="apps"></ol>
+<header>
+  <h1>ZZUNDI STUDIO</h1>
+  <nav class="lang-switch" aria-label="Language">
+    <button type="button" data-lang="ko">한국어</button> · <button type="button" data-lang="en">English</button>
+  </nav>
+</header>
+<table>
+  <thead><tr><th>No.</th><th>Name</th><th>Platform</th><th>Language</th><th></th></tr></thead>
+  <tbody id="apps"></tbody>
+</table>
 <footer id="contact"></footer>
 <script>
-fetch('apps.json').then(r => r.json()).then(d => {
-  const ko = (navigator.language || '').toLowerCase().startsWith('ko');
-  const pick = o => (ko ? o.ko : o.en) || o.en || o.ko;
-  const label = { web: 'Web', ios: 'iOS', android: 'Android' };
-  const st = { live: '', wip: ko ? '준비 중' : 'Coming soon', 'in-review': ko ? '심사 중' : 'In review', 'ready-to-submit': ko ? '출시 준비' : 'Coming soon' };
-  const ol = document.getElementById('apps');
-  for (const a of d.apps.filter(a => a.status !== 'cancelled')) {
-    const li = document.createElement('li');
+const LANG_ORDER = ['en', 'ko', 'ja', 'zh-CN', 'zh-TW', 'es', 'pt-BR'];
+let lang = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().startsWith('ko') ? 'ko' : 'en');
+let data = null;
+
+function render() {
+  const d = data;
+  const ko = lang === 'ko';
+  document.documentElement.lang = lang;
+  for (const b of document.querySelectorAll('.lang-switch button')) b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+  const pick = o => (o && (ko ? o.ko : o.en)) || (o && (o.en || o.ko)) || '';
+  const L = {
+    platform: { web: 'Web', ios: 'iOS', android: 'Android' },
+    lang: { en: 'EN', ko: 'KO', ja: 'JA', 'zh-CN': 'ZH-CN', 'zh-TW': 'ZH-TW', es: 'ES', 'pt-BR': 'PT-BR' },
+  };
+  const sorted = (list, cls) => cls === 'lang' ? (list || []).slice().sort((a, b) => LANG_ORDER.indexOf(a) - LANG_ORDER.indexOf(b)) : list || [];
+  const chips = (list, cls) => sorted(list, cls).map(v => `<span class="chip ${cls}">${L[cls][v] || v}</span>`).join('');
+  const ID_PREFIX = 'No.'; // 제품 번호 표기. 영상 쇼케이스 번호(EP)와 별개
+  const id = n => ID_PREFIX + String(n).padStart(3, '0');
+  const tbody = document.getElementById('apps');
+  tbody.innerHTML = '';
+  for (const a of d.apps.slice().sort((a, b) => b.no - a.no)) {
     const href = a.url || (a.appStoreId ? `https://apps.apple.com/app/id${a.appStoreId}` : a.support || '#');
-    const bits = [pick(a.tagline), label[a.type] || a.type, st[a.status]].filter(Boolean).join(' · ');
-    const links = [a.support ? `<a href="${a.support}">Support</a>` : '', a.privacy ? `<a href="${a.privacy}">Privacy</a>` : ''].join('');
-    li.innerHTML = `<span>${a.ep || ''}</span><div><a href="${href}"><b>${pick(a.name)}</b></a><small>${bits}${links}</small></div>`;
-    ol.appendChild(li);
+    const p = chips(a.platforms, 'platform'), l = chips(a.languages, 'lang');
+    const tr = document.createElement('tr');
+    tr.innerHTML =
+      `<td class="ep">${id(a.no)}</td>` +
+      `<td class="name"><a href="${href}"><b>${pick(a.name)}</b></a><small>${pick(a.tagline)}</small><span class="mobile">${p} ${l}</span></td>` +
+      `<td class="chips">${p}</td><td class="chips">${l}</td>` +
+      `<td class="links">${a.support ? `<a href="${a.support}">Support</a>` : ''}${a.privacy ? `<a href="${a.privacy}">Privacy</a>` : ''}</td>`;
+    tbody.appendChild(tr);
   }
   document.getElementById('contact').textContent = d.studio.email;
-});
+}
+
+for (const b of document.querySelectorAll('.lang-switch button')) {
+  b.addEventListener('click', () => { lang = b.dataset.lang; localStorage.setItem('lang', lang); render(); });
+}
+fetch('apps.json').then(r => r.json()).then(d => { data = d; render(); });
 </script>
 </main></body>
 </html>

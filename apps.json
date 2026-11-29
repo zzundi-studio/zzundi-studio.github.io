@@ -13,13 +13,23 @@
         "en": "Meta-TFT"
       },
       "tagline": {
-        "ko": "TFT 통계, 꼭 필요한 것만 빠르게",
-        "en": "A cleaner Teamfight Tactics stats site — just the essentials, fast"
+        "ko": "심플하고 빠른 TFT 통계",
+        "en": "Simple, fast TFT stats"
       },
-      "type": "web",
+      "platforms": [
+        "web"
+      ],
+      "languages": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "zh-CN",
+        "zh-TW",
+        "pt-BR"
+      ],
       "status": "live",
-      "url": "https://meta-tft.com",
-      "ep": "EP.001"
+      "url": "https://meta-tft.com"
     },
     {
       "no": 2,
@@ -29,74 +39,105 @@
         "en": "LATARA"
       },
       "tagline": {
-        "ko": "내 인생을 한 페이지에 — 연도별 타임라인과 카테고리별 단 하나의 픽",
-        "en": "Lay out your life on one page: a timeline by topic, plus one favorite pick per category"
+        "ko": "내 인생을 한 장에. 연도별 타임라인과 카테고리별 1개의 픽",
+        "en": "Your life on one page: a year-by-year timeline and one pick per category"
       },
-      "type": "web",
+      "platforms": [
+        "web"
+      ],
+      "languages": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "zh-CN",
+        "zh-TW",
+        "pt-BR"
+      ],
       "status": "live",
-      "url": "https://life-timeline.com",
-      "ep": "EP.002"
+      "url": "https://life-timeline.com"
     },
     {
       "no": 3,
-      "slug": "dodgebug",
-      "name": {
-        "ko": "",
-        "en": "Dodgebug: Ladybug Dash"
-      },
-      "tagline": {
-        "ko": "끌어서 벌레를 피하는 무당벌레",
-        "en": "Brush past bugs, fill the ring, burst"
-      },
-      "type": "ios",
-      "status": "in-review",
-      "appStoreId": "6823127350",
-      "bundle": "com.junho2343.dodgebug",
-      "support": "/dodgebug/",
-      "privacy": "/dodgebug/privacy.html",
-      "ep": "EP.003"
-    },
-    {
-      "no": 4,
-      "slug": "murim",
+      "slug": "third-rate-swordsman",
       "name": {
         "ko": "삼류검객",
         "en": "Third-Rate Swordsman"
       },
       "tagline": {
-        "ko": "무협 픽셀 서바이버",
-        "en": "A wuxia pixel survivor"
+        "ko": "삼류 검객이 고수가 될 때까지 버티는 무협 액션",
+        "en": "Survive until a third-rate swordsman becomes a master"
       },
-      "type": "ios",
+      "platforms": [
+        "ios"
+      ],
+      "languages": [
+        "en",
+        "ko",
+        "ja",
+        "zh-CN"
+      ],
       "status": "in-review",
       "appStoreId": "6827106700",
       "bundle": "com.junho2343.murim",
-      "support": "/murim/",
-      "privacy": "/murim/privacy.html",
-      "ep": "EP.004"
+      "support": "/third-rate-swordsman/",
+      "privacy": "/third-rate-swordsman/privacy.html"
+    },
+    {
+      "no": 4,
+      "slug": "dodgebug",
+      "name": {
+        "ko": "피해라 무당벌레",
+        "en": "Dodge, Ladybug!"
+      },
+      "tagline": {
+        "ko": "끌어서 피하는 무당벌레",
+        "en": "Drag to dodge, little ladybug"
+      },
+      "platforms": [
+        "ios"
+      ],
+      "languages": [
+        "en",
+        "ko",
+        "ja",
+        "zh-CN"
+      ],
+      "status": "in-review",
+      "appStoreId": "6823127350",
+      "bundle": "com.junho2343.dodgebug",
+      "support": "/dodgebug/",
+      "privacy": "/dodgebug/privacy.html"
     },
     {
       "no": 5,
-      "slug": "brickrogue",
+      "slug": "psychic-bricks",
       "name": {
         "ko": "초능력 벽돌깨기",
         "en": "Psychic Bricks"
       },
       "tagline": {
-        "ko": "한 손가락 벽돌깨기 + 로그라이트",
-        "en": "One-finger brick breaker with roguelite perks"
+        "ko": "3턴마다 초능력 하나, 손가락은 하나",
+        "en": "One finger, a new psychic power every 3 turns"
       },
-      "type": "ios",
+      "platforms": [
+        "ios"
+      ],
+      "languages": [
+        "en",
+        "ko",
+        "ja",
+        "zh-CN"
+      ],
       "status": "ready-to-submit",
       "appStoreId": "6840018626",
       "bundle": "com.junho2343.brickrogue",
-      "support": "/brickrogue/",
-      "privacy": "/brickrogue/privacy.html",
-      "ep": "EP.005"
+      "support": "/psychic-bricks/",
+      "privacy": "/psychic-bricks/privacy.html"
     },
     {
       "no": 6,
-      "slug": "ddakji",
+      "slug": "coffee-ddakji",
       "name": {
         "ko": "커피딱지",
         "en": "Coffee Ddakji"
@@ -105,26 +146,16 @@
         "ko": "오늘 커피는 누가 쏠까?",
         "en": "Who buys coffee today?"
       },
-      "type": "web",
+      "platforms": [
+        "web",
+        "ios"
+      ],
+      "languages": [
+        "ko",
+        "en"
+      ],
       "status": "wip",
-      "url": "/ddakji/",
-      "ep": "EP.006"
-    },
-    {
-      "no": 7,
-      "slug": "onebyme",
-      "name": {
-        "ko": "oneby.me",
-        "en": "oneby.me"
-      },
-      "tagline": {
-        "ko": "카테고리마다 단 하나의 추천",
-        "en": "One pick per category"
-      },
-      "type": "web",
-      "status": "live",
-      "url": "https://oneby.me",
-      "ep": "EP.007"
+      "url": "/coffee-ddakji/"
     }
   ]
 }

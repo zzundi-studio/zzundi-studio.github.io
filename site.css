@@ -1,0 +1,18 @@
+/* ZZUNDI Studio 공개 페이지 공통 스타일. 허브와 앱별 지원·개인정보 페이지가 같이 쓴다 */
+:root { color-scheme: light dark; --line: rgba(128,128,128,0.22); --dim: rgba(128,128,128,0.95); --chip: rgba(128,128,128,0.14); }
+body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #fff; color: #1b1e23; }
+@media (prefers-color-scheme: dark) { body { background: #16181c; color: #f2efe8; } }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a:hover { text-decoration-color: currentColor; }
+main { max-width: 680px; margin: 0 auto; padding: 24px 20px 72px; }
+nav.top { max-width: 680px; margin: 0 auto; padding: 28px 20px 0; font-size: 12px; letter-spacing: 0.12em; font-weight: 800; }
+nav.top a { text-decoration: none; color: var(--dim); }
+nav.top a:hover { color: inherit; }
+h1 { font-size: 26px; margin: 24px 0 4px; letter-spacing: -0.01em; }
+h1 small { display: block; font-size: 14px; font-weight: 400; color: var(--dim); letter-spacing: 0; margin-top: 2px; }
+h2 { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 36px 0 8px; font-weight: 600; }
+p, li { margin: 0 0 12px; }
+ul { padding-left: 20px; }
+p.lead { color: var(--dim); margin-bottom: 24px; }
+footer.page { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); }
+footer.page a { margin-right: 14px; }

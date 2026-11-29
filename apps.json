@@ -39,7 +39,7 @@
         "en": "LATARA"
       },
       "tagline": {
-        "ko": "내 인생을 한 장에. 연도별 타임라인과 카테고리별 1개의 픽",
+        "ko": "내 인생을 한 장에. 연도별 타임라인과 카테고리별 단 하나의 선택",
         "en": "Your life on one page: a year-by-year timeline and one pick per category"
       },
       "platforms": [
@@ -65,8 +65,8 @@
         "en": "Third-Rate Swordsman"
       },
       "tagline": {
-        "ko": "삼류 검객이 고수가 될 때까지 버티는 무협 액션",
-        "en": "Survive until a third-rate swordsman becomes a master"
+        "ko": "무협 픽셀 서바이버",
+        "en": "A wuxia pixel survivor"
       },
       "platforms": [
         "ios"
@@ -117,8 +117,8 @@
         "en": "Psychic Bricks"
       },
       "tagline": {
-        "ko": "3턴마다 초능력 하나, 손가락은 하나",
-        "en": "One finger, a new psychic power every 3 turns"
+        "ko": "초능력 벽돌깨기",
+        "en": "Psychic Bricks"
       },
       "platforms": [
         "ios"

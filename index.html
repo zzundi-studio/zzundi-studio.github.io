@@ -5,10 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZZUNDI Studio</title>
 <meta name="description" content="ZZUNDI Studio — 작은 게임과 도구를 만듭니다.">
+<meta property="og:title" content="ZZUNDI Studio">
+<meta property="og:description" content="작은 게임과 도구를 만듭니다.">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1a1433">
+<meta property="og:site_name" content="ZZUNDI Studio">
+<meta property="og:image" content="https://zzundi-studio.github.io/og.jpg">
 <style>
   :root { color-scheme: light dark; --line: rgba(128,128,128,0.22); --dim: rgba(128,128,128,0.95); --chip: rgba(128,128,128,0.14); }
   body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #fff; color: #1b1e23; }
-  @media (prefers-color-scheme: dark) { body { background: #16181c; color: #f2efe8; } }
+  @media (prefers-color-scheme: dark) { body { background: #1a1433; color: #f2efe8; } }
   a { color: inherit; text-decoration: none; }
   a:hover { text-decoration: underline; }
   main { max-width: 920px; margin: 0 auto; padding: 56px 20px; }
@@ -23,7 +30,7 @@
   td.chips { white-space: nowrap; }
   .chip { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 8px; border-radius: 6px; margin: 0 4px 4px 0; }
   .chip.platform { background: #1b1e23; color: #fff; font-weight: 700; }
-  @media (prefers-color-scheme: dark) { .chip.platform { background: #f2efe8; color: #16181c; } }
+  @media (prefers-color-scheme: dark) { .chip.platform { background: #f2efe8; color: #1a1433; } }
   .chip.lang { border: 1px solid var(--line); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.04em; }
   td.links { white-space: nowrap; text-align: right; padding-top: 15px; }
   td.links a { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; margin-left: 6px; color: inherit; }
@@ -31,6 +38,8 @@
   footer { margin-top: 36px; font-size: 13px; color: var(--dim); }
   header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; }
   header h1 { margin: 0; }
+  header .brand { display: flex; align-items: center; gap: 14px; }
+  header .brand img { width: 56px; height: 56px; border-radius: 50%; image-rendering: pixelated; }
   .lang-switch { font-size: 13px; color: var(--dim); }
   .lang-switch button { font: inherit; background: none; border: 0; color: inherit; cursor: pointer; padding: 4px 6px; }
   .lang-switch button[aria-pressed="true"] { color: inherit; font-weight: 700; color: #1b1e23; }
@@ -44,7 +53,7 @@
 </head>
 <body><main>
 <header>
-  <h1>ZZUNDI STUDIO</h1>
+  <div class="brand"><img src="/profile.png" alt="" width="56" height="56"><h1>ZZUNDI STUDIO</h1></div>
   <nav class="lang-switch" aria-label="Language">
     <button type="button" data-lang="ko">한국어</button> · <button type="button" data-lang="en">English</button>
   </nav>

@@ -19,7 +19,8 @@
       "status": "live",
       "platforms": {
         "web": "https://meta-tft.com"
-      }
+      },
+      "icon": "/icons/meta-tft.png"
     },
     {
       "no": 2,
@@ -35,7 +36,8 @@
       "status": "live",
       "platforms": {
         "web": "https://life-timeline.com"
-      }
+      },
+      "icon": "/icons/latara.png"
     },
     {
       "no": 3,
@@ -45,7 +47,7 @@
         "en": "Third-Rate Swordsman"
       },
       "tagline": {
-        "ko": "무협 픽셀 서바이버",
+        "ko": "베고 버티고 경지를 넘어라",
         "en": "A wuxia pixel survivor"
       },
       "status": "in-review",
@@ -54,8 +56,9 @@
       "support": "/third-rate-swordsman/",
       "privacy": "/third-rate-swordsman/privacy.html",
       "platforms": {
-        "ios": null
-      }
+        "ios": "https://apps.apple.com/app/id6827106700"
+      },
+      "icon": "/icons/third-rate-swordsman.png"
     },
     {
       "no": 4,
@@ -74,8 +77,9 @@
       "support": "/dodgebug/",
       "privacy": "/dodgebug/privacy.html",
       "platforms": {
-        "ios": null
-      }
+        "ios": "https://apps.apple.com/app/id6823127350"
+      },
+      "icon": "/icons/dodgebug.png"
     },
     {
       "no": 5,
@@ -94,8 +98,9 @@
       "support": "/psychic-bricks/",
       "privacy": "/psychic-bricks/privacy.html",
       "platforms": {
-        "ios": null
-      }
+        "ios": "https://apps.apple.com/app/id6840018626"
+      },
+      "icon": "/icons/psychic-bricks.png"
     },
     {
       "no": 6,

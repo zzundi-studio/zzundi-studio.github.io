@@ -1,19 +1,27 @@
 /* ZZUNDI Studio 공개 페이지 공통 스타일. 허브와 앱별 지원·개인정보 페이지가 같이 쓴다 */
-:root { color-scheme: light dark; --line: rgba(128,128,128,0.22); --dim: rgba(128,128,128,0.95); --chip: rgba(128,128,128,0.14); }
-body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #fff; color: #1b1e23; }
-@media (prefers-color-scheme: dark) { body { background: #1a1433; color: #f2efe8; } }
+:root { color-scheme: dark; --line: rgba(128,128,128,0.22); --dim: rgba(128,128,128,0.95); --chip: rgba(128,128,128,0.14); }
+body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #1a1433; color: #f2efe8; }
 a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 a:hover { text-decoration-color: currentColor; }
-main { max-width: 680px; margin: 0 auto; padding: 24px 20px 72px; }
-nav.top { max-width: 680px; margin: 0 auto; padding: 28px 20px 0; font-size: 12px; letter-spacing: 0.12em; font-weight: 800; }
-nav.top a { text-decoration: none; color: var(--dim); display: inline-flex; align-items: center; gap: 10px; }
-nav.top img { width: 26px; height: 26px; border-radius: 50%; image-rendering: pixelated; }
-nav.top a:hover { color: inherit; }
+body { min-width: 320px; }
+main { max-width: 680px; margin: 0 auto; padding: 8px 20px 72px; }
+/* 헤더·푸터는 허브(index.html)와 같은 모양 */
+header.top { max-width: 680px; margin: 0 auto; padding: 56px 20px 0; }
+header.top .brand { display: flex; align-items: flex-end; gap: 10px; }
+header.top .brand a { color: inherit; text-decoration: none; font-size: 22px; font-weight: 800; letter-spacing: 0.04em; line-height: 1.5; padding-bottom: 3px; white-space: nowrap; }
+.dog { display: block; flex: none; width: 68px; margin: 0 0 -3px -5px; image-rendering: pixelated; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+footer.page { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); }
+footer.page a { color: inherit; text-decoration: none; }
+footer.page a:hover { color: #f9a568; }
+@media (max-width: 720px) {
+  header.top { padding: 36px 16px 0; }
+  header.top .brand { gap: 6px; }
+  header.top .brand a { font-size: 18px; }
+  main { padding: 8px 16px 56px; }
+}
 h1 { font-size: 26px; margin: 24px 0 4px; letter-spacing: -0.01em; }
 h1 small { display: block; font-size: 14px; font-weight: 400; color: var(--dim); letter-spacing: 0; margin-top: 2px; }
 h2 { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 36px 0 8px; font-weight: 600; }
 p, li { margin: 0 0 12px; }
 ul { padding-left: 20px; }
 p.lead { color: var(--dim); margin-bottom: 24px; }
-footer.page { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); }
-footer.page a { margin-right: 14px; }

@@ -113,9 +113,9 @@
         "ko": "오늘 커피는 누가 쏠까?",
         "en": "Who buys coffee today?"
       },
-      "status": "wip",
+      "status": "live",
       "platforms": {
-        "web": null,
+        "web": "https://zzundi-studio.github.io/coffee-ddakji/",
         "ios": null
       }
     }

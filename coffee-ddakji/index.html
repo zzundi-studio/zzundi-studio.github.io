@@ -1,15 +1,31 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="theme-color" content="#2a1d14" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <title>커피딱지 Coffee Ddakji — 오늘 커피는 누가 쏠까?</title>
-    <meta name="description" content="커피딱지 · 오늘 커피는 누가 쏠까? 친구와 링크 하나로 붙는 1:1 딱지치기. 설치·가입 없음. Coffee Ddakji — who buys coffee today? Korean ddakji, 1:1, no install." />
-    <script type="module" crossorigin src="/coffee-ddakji/assets/index-SYzVHluA.js"></script>
-    <link rel="stylesheet" crossorigin href="/coffee-ddakji/assets/index-CQb_8oLF.css">
+    <!--seo-->
+    <title>Coffee Ddakji — Play Korean Ddakji Online | Who Buys Coffee?</title>
+    <meta name="description" content="Play ddakji, the classic Korean paper-tile flipping game, 1:1 with a friend from a single link. Flip their tile and they buy the coffee. Plays right in your browser." />
+    <link rel="canonical" href="https://zzundi-studio.github.io/coffee-ddakji/" />
+    <link rel="alternate" hreflang="en" href="https://zzundi-studio.github.io/coffee-ddakji/" />
+    <link rel="alternate" hreflang="ko" href="https://zzundi-studio.github.io/coffee-ddakji/ko/" />
+    <link rel="alternate" hreflang="x-default" href="https://zzundi-studio.github.io/coffee-ddakji/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ZZUNDI Studio" />
+    <meta property="og:url" content="https://zzundi-studio.github.io/coffee-ddakji/" />
+    <meta property="og:title" content="Coffee Ddakji — Play Korean Ddakji Online | Who Buys Coffee?" />
+    <meta property="og:description" content="Play ddakji, the classic Korean paper-tile flipping game, 1:1 with a friend from a single link. Flip their tile and they buy the coffee. Plays right in your browser." />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <!--/seo-->
+    <!-- Google 애널리틱스(ZZUNDI Studio 사이트 전체 한 속성) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JWCYCQEGQM"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JWCYCQEGQM');</script>
+    <script type="module" crossorigin src="/coffee-ddakji/assets/index-DqUqR-Lc.js"></script>
+    <link rel="stylesheet" crossorigin href="/coffee-ddakji/assets/index-B9GHy_as.css">
   </head>
   <body>
     <!-- 앱처럼: 폰에선 화면 가득, 넓은 화면에선 가운데 세로 앱 화면 -->
@@ -35,7 +51,7 @@
       </button>
 
       <div id="menu" class="overlay">
-        <h1>COFFEE<br>DDAKJI</h1>
+        <h1 id="title"></h1>
         <p class="slogan" id="slogan"></p>
         <button id="btn-ai" class="primary"></button>
         <button id="btn-create"></button>

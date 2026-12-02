@@ -116,7 +116,8 @@
       "status": "live",
       "platforms": {
         "web": "https://zzundi-studio.github.io/coffee-ddakji/"
-      }
+      },
+      "icon": "/icons/coffee-ddakji.png"
     }
   ]
 }

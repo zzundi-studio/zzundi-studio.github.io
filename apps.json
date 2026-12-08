@@ -114,7 +114,7 @@
         "en": "Who buys coffee today?"
       },
       "status": "live",
-      "privacy": "/privacy.html",
+      "privacy": "/coffee-ddakji/privacy.html",
       "platforms": {
         "web": "/coffee-ddakji/"
       },

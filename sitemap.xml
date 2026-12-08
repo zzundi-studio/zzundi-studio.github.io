@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://zzundi-studio.github.io/en/coffee-ddakji/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi-studio.github.io/en/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi-studio.github.io/ko/coffee-ddakji/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi-studio.github.io/ko/coffee-ddakji/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi-studio.github.io/en/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi-studio.github.io/ko/coffee-ddakji/privacy.html"/>
+  </url>
+  <url>
     <loc>https://zzundi-studio.github.io/en/dodgebug/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi-studio.github.io/en/dodgebug/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi-studio.github.io/ko/dodgebug/"/>

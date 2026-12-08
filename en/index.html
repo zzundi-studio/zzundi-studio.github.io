@@ -89,6 +89,8 @@
   .sort { display: inline-flex; align-items: center; gap: 4px; padding: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
   .sort:hover { color: #f2efe8; }
   .sort span { font-size: 12px; }
+  .intro { margin: -28px 0 36px; color: var(--dim); font-size: 14px; }
+  @media (max-width: 720px) { .intro { margin: -18px 0 24px; } }
 </style>
 <!-- Google 애널리틱스(스튜디오 전체 한 속성) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JWCYCQEGQM"></script>
@@ -105,50 +107,31 @@
     <span>English</span>
   </a>
 </header>
+<p class="intro">We make small games and tools.</p>
+<!-- apps:start — 아래 줄은 tools/build.mjs가 apps.json으로 쓴다. 손대지 말고 apps.json을 고친 뒤 다시 돌린다 -->
 <table>
-  <thead><tr id="head"></tr></thead>
-  <tbody id="apps"></tbody>
+<thead><tr><th aria-sort="descending"><button type="button" class="sort">No.<span aria-hidden="true">↓</span></button></th><th>Name</th><th>Platform</th><th></th></tr></thead>
+<tbody id="apps">
+<tr><td class="ep"><span>No.</span><b>006</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/coffee-ddakji.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Coffee Ddakji</b><small>Who buys coffee today?</small></div></div><span class="mobile"><a class="chip platform link" href="/en/coffee-ddakji/">Web ↗</a><a class="doc" href="/en/privacy.html">Privacy Policy</a></span></td><td class="plats"><a class="chip platform link" href="/en/coffee-ddakji/">Web ↗</a></td><td class="links"><a class="doc" href="/en/privacy.html">Privacy Policy</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>005</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/psychic-bricks.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Psychic Bricks</b><small>Break the bricks</small></div></div><span class="mobile"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a><a class="doc" href="/en/psychic-bricks/">Support</a><a class="doc" href="/en/psychic-bricks/privacy.html">Privacy Policy</a></span></td><td class="plats"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a></td><td class="links"><a class="doc" href="/en/psychic-bricks/">Support</a><a class="doc" href="/en/psychic-bricks/privacy.html">Privacy Policy</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>004</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/dodgebug.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Dodge, Ladybug!</b><small>Drag to dodge, little ladybug</small></div></div><span class="mobile"><span class="chip platform off" title="Coming soon">iOS</span><a class="doc" href="/en/dodgebug/">Support</a><a class="doc" href="/en/dodgebug/privacy.html">Privacy Policy</a></span></td><td class="plats"><span class="chip platform off" title="Coming soon">iOS</span></td><td class="links"><a class="doc" href="/en/dodgebug/">Support</a><a class="doc" href="/en/dodgebug/privacy.html">Privacy Policy</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>003</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/third-rate-swordsman.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Third-Rate Swordsman</b><small>A wuxia pixel survivor</small></div></div><span class="mobile"><span class="chip platform off" title="Coming soon">iOS</span><a class="doc" href="/en/third-rate-swordsman/">Support</a><a class="doc" href="/en/third-rate-swordsman/privacy.html">Privacy Policy</a></span></td><td class="plats"><span class="chip platform off" title="Coming soon">iOS</span></td><td class="links"><a class="doc" href="/en/third-rate-swordsman/">Support</a><a class="doc" href="/en/third-rate-swordsman/privacy.html">Privacy Policy</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>002</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/latara.png" alt="" width="36" height="36" loading="lazy"></span><div><b>LATARA</b><small>Your life on one page</small></div></div><span class="mobile"><a class="chip platform link" href="https://life-timeline.com">Web ↗</a></span></td><td class="plats"><a class="chip platform link" href="https://life-timeline.com">Web ↗</a></td><td class="links"></td></tr>
+<tr><td class="ep"><span>No.</span><b>001</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/meta-tft.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Meta-TFT</b><small>Simple, fast TFT stats</small></div></div><span class="mobile"><a class="chip platform link" href="https://meta-tft.com">Web ↗</a></span></td><td class="plats"><a class="chip platform link" href="https://meta-tft.com">Web ↗</a></td><td class="links"></td></tr>
+</tbody>
 </table>
-<footer><span>© 2026 · <span id="contact"></span></span></footer>
+<!-- apps:end -->
+<footer><span>© 2026 · <a href="mailto:zzundi.studio@gmail.com">zzundi.studio@gmail.com</a></span><a href="/en/privacy.html">Privacy Policy</a></footer>
 <script>
-// 주소가 언어를 정한다(/ko/면 한국어)
-const lang = document.documentElement.lang === 'ko' ? 'ko' : 'en';
-// 사이트 안 주소(/로 시작)는 지금 언어를 앞에 붙인다
-const here = u => (u && u.startsWith('/') ? `/${lang}${u}` : u);
-let data = null;
-let desc = true; // No. 정렬: 기본 최신순
-const T = {
-  ko: { no: 'No.', name: '이름', platform: '플랫폼', support: '지원', privacy: '개인정보 처리방침', soon: '준비 중' },
-  en: { no: 'No.', name: 'Name', platform: 'Platform', support: 'Support', privacy: 'Privacy Policy', soon: 'Coming soon' },
-};
-const PLATFORM = { web: 'Web', ios: 'iOS', android: 'Android' };
-
-function render() {
-  const t = T[lang];
-  const pick = o => (o && o[lang]) || (o && (o.en || o.ko)) || '';
-  document.getElementById('head').innerHTML = `<th aria-sort="${desc ? 'descending' : 'ascending'}"><button type="button" class="sort">${t.no}<span aria-hidden="true">${desc ? '↓' : '↑'}</span></button></th><th>${t.name}</th><th>${t.platform}</th><th></th>`;
-  document.querySelector('.sort').onclick = () => { desc = !desc; render(); };
+// No. 정렬: 처음엔 최신순으로 그려져 있고, 누르면 줄 순서만 뒤집는다
+document.querySelector('.sort').onclick = e => {
+  const th = e.currentTarget.parentElement;
+  const desc = th.getAttribute('aria-sort') !== 'descending';
+  th.setAttribute('aria-sort', desc ? 'descending' : 'ascending');
+  e.currentTarget.querySelector('span').textContent = desc ? '↓' : '↑';
   const tbody = document.getElementById('apps');
-  tbody.innerHTML = '';
-  for (const a of data.apps.slice().sort((x, y) => desc ? y.no - x.no : x.no - y.no)) {
-    const plats = Object.entries(a.platforms || {}).map(([k, url]) =>
-      url ? `<a class="chip platform link" href="${here(url)}">${PLATFORM[k] || k} ↗</a>`
-          : `<span class="chip platform off" title="${t.soon}">${PLATFORM[k] || k}</span>`).join('');
-    const docs = (a.support ? `<a class="doc" href="${here(a.support)}">${t.support}</a>` : '') +
-                 (a.privacy ? `<a class="doc" href="${here(a.privacy)}">${t.privacy}</a>` : '');
-    const tr = document.createElement('tr');
-    tr.innerHTML =
-      `<td class="ep"><span>No.</span><b>${String(a.no).padStart(3, '0')}</b></td>` +
-      `<td class="name"><div class="app"><span class="icon">${a.icon ? `<img src="${a.icon}" alt="" loading="lazy">` : [...pick(a.name)][0]}</span>` +
-        `<div><b>${pick(a.name)}</b><small>${pick(a.tagline)}</small></div></div><span class="mobile">${plats}${docs}</span></td>` +
-      `<td class="plats">${plats}</td>` +
-      `<td class="links">${docs}</td>`;
-    tbody.appendChild(tr);
-  }
-  document.getElementById('contact').innerHTML = `<a href="mailto:${data.studio.email}">${data.studio.email}</a>`;
-}
-
-fetch('/apps.json').then(r => r.json()).then(d => { data = d; render(); });
+  [...tbody.rows].reverse().forEach(r => tbody.appendChild(r));
+};
 </script>
 <script src="/lang.js"></script>
 <script src="/dog.js"></script>

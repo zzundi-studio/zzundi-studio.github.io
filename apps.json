@@ -30,8 +30,8 @@
         "en": "LATARA"
       },
       "tagline": {
-        "ko": "내 인생을 한 장에. 연도별 타임라인과 카테고리별 단 하나의 선택",
-        "en": "Your life on one page: a year-by-year timeline and one pick per category"
+        "ko": "내 인생을 한 장에",
+        "en": "Your life on one page"
       },
       "status": "live",
       "platforms": {
@@ -114,6 +114,7 @@
         "en": "Who buys coffee today?"
       },
       "status": "live",
+      "privacy": "/privacy.html",
       "platforms": {
         "web": "/coffee-ddakji/"
       },

@@ -89,10 +89,10 @@
         "en": "Psychic Bricks"
       },
       "tagline": {
-        "ko": "초능력 벽돌깨기",
-        "en": "Psychic Bricks"
+        "ko": "벽돌을 부숴라",
+        "en": "Break the bricks"
       },
-      "status": "ready-to-submit",
+      "status": "live",
       "appStoreId": "6840018626",
       "bundle": "com.junho2343.brickrogue",
       "support": "/psychic-bricks/",

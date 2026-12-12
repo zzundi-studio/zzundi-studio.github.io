@@ -52,7 +52,7 @@
   const HAPPY = ['.##.', '#..#'];
   const BLUSH = [[10, 21], [11, 21], [30, 21], [31, 21]];
   const shut = (x, y) => y >= 18 && y <= 20 && ((x >= 11 && x <= 16) || (x >= 24 && x <= 31)) && 'ong'.includes(ART[y][x]);
-  const MARK = { '!': ['#', '#', '#', '.', '#'], '?': ['###', '..#', '.##', '...', '.#.'] };
+  const MARK = { '!': ['#', '#', '#', '.', '#'] };
   const st = { t: 0, ear: 0, pawL: 0, pawR: 0, popAt: -1, noBubbleUntil: 0, gx: 0, gy: 0, hearts: [], awake: 0, look: 0, sleepAt: 0, mark: '', markAt: -99, happyUntil: 0 };
   let G = 1; // 1이면 몸 전체 흔들림(gx, gy) 적용
   const px = (x, y, c, a = 1) => { ctx.globalAlpha = a; ctx.fillStyle = c; ctx.fillRect(OX + x + G * st.gx, OY + y + G * st.gy, 1, 1); };
@@ -99,7 +99,7 @@
       const s = t - h.t, a = s < 8 ? 1 : (14 - s) / 6;
       HEART.forEach((row, yy) => [...row].forEach((c, xx) => c === '#' && px(h.x + xx + (s % 4 === 3 ? 1 : 0), h.y - (s >> 1) + yy, '#ff8fa3', a)));
     }
-    // 깰 때 머리 위 !(목록) ?(만드는 중 줄). 1.2초 뒤 사라짐
+    // 목록 줄에 올리면 머리 위에 !. 1.2초 뒤 사라짐
     if (st.mark && t - st.markAt < 12) MARK[st.mark].forEach((row, yy) => [...row].forEach((c, xx) => c === '#' && px(24 + xx, -8 + yy - (t - st.markAt < 2 ? 1 : 0), '#f2efe8')));
     // z: 3개가 시차를 두고 오른쪽 위로 1도트씩
     for (let i = 0; i < 3 && !st.awake; i++) {
@@ -134,13 +134,13 @@
     st.awake = 0; st.look = 0;
     st.noBubbleUntil = st.t - st.t % BREATH + BREATH * 2;
   };
-  // 목록 줄에 새로 올리면 머리 위에 !(??? 줄은 ?)를 띄우며 잠깐 눈을 뜬다
+  // 목록 줄에 새로 올리면 머리 위에 !를 띄우며 잠깐 눈을 뜬다
   let row = null;
   document.addEventListener('mouseover', e => {
     const tr = e.target.closest && e.target.closest('tbody tr');
     if (tr === row) return;
     row = tr;
-    if (tr) peek(tr.classList.contains('next') ? '?' : '!', 10);
+    if (tr) peek('!', 10);
   });
   document.addEventListener('mousemove', e => {
     const b = cv.getBoundingClientRect();

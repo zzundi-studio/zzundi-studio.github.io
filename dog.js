@@ -45,7 +45,15 @@
   const inPawR = (x, y) => y >= 23 && x >= 26 && x <= 40;
   const Z = ['####', '...#', '..#.', '.#..', '####'];
   const HEART = ['.#.#.', '#####', '#####', '.###.', '..#..'];
-  const st = { t: 0, ear: 0, pawL: 0, pawR: 0, popAt: -1, noBubbleUntil: 0, gx: 0, gy: 0, hearts: [] };
+  // 깬 눈: 감은 눈 줄(o·n·g)을 털로 덮고 그 자리에 뜬 눈(아래 끝을 20행에 맞춤). # 눈동자, * 반짝, + 아래 비친 빛.
+  // 볼에 분홍, 하트 띄울 때는 웃는 눈(^^). look은 커서 쪽으로 1도트
+  const EYE = ['.###.', '#*###', '####+', '.##.'];
+  const EYE_C = { '#': PAL.n, '*': '#ffffff', '+': '#8f7aa8' };
+  const HAPPY = ['.##.', '#..#'];
+  const BLUSH = [[10, 21], [11, 21], [30, 21], [31, 21]];
+  const shut = (x, y) => y >= 18 && y <= 20 && ((x >= 11 && x <= 16) || (x >= 24 && x <= 31)) && 'ong'.includes(ART[y][x]);
+  const MARK = { '!': ['#', '#', '#', '.', '#'], '?': ['###', '..#', '.##', '...', '.#.'] };
+  const st = { t: 0, ear: 0, pawL: 0, pawR: 0, popAt: -1, noBubbleUntil: 0, gx: 0, gy: 0, hearts: [], awake: 0, look: 0, sleepAt: 0, mark: '', markAt: -99, happyUntil: 0 };
   let G = 1; // 1이면 몸 전체 흔들림(gx, gy) 적용
   const px = (x, y, c, a = 1) => { ctx.globalAlpha = a; ctx.fillStyle = c; ctx.fillRect(OX + x + G * st.gx, OY + y + G * st.gy, 1, 1); };
   const draw = (mask, dy) => {
@@ -65,7 +73,14 @@
     if (st.pawR) draw(inPawR, -1);
     // 콧물풍선: 숨에 맞춰 반지름 0~3
     const r = Math.round(3 * Math.sin(Math.PI * ph / BREATH)), cx = 25, cy = 24;
-    if (t >= st.noBubbleUntil && r > 0) {
+    if (st.awake) {
+      for (let y = 18; y <= 20; y++) for (let x = 11; x <= 31; x++) if (shut(x, y)) px(x, y, PAL.m);
+      const happy = t < st.happyUntil, eye = happy ? HAPPY : EYE, look = happy ? 0 : st.look;
+      const y0 = happy ? 18 : 21 - eye.length, dx = Math.floor((4 - eye[0].length) / 2);
+      for (const ex of [12, 25]) eye.forEach((row, yy) => [...row].forEach((c, xx) => c !== '.' && px(ex + dx + look + xx, y0 + yy, EYE_C[c] || PAL.n)));
+      for (const [x, y] of BLUSH) px(x, y, '#ff8c96', 0.85);
+    }
+    if (!st.awake && t >= st.noBubbleUntil && r > 0) {
       for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) {
         const d = Math.hypot(dx, dy);
         if (d < r - 0.5) px(cx + dx, cy + dy, '#bfe3ff', 0.35);
@@ -84,8 +99,10 @@
       const s = t - h.t, a = s < 8 ? 1 : (14 - s) / 6;
       HEART.forEach((row, yy) => [...row].forEach((c, xx) => c === '#' && px(h.x + xx + (s % 4 === 3 ? 1 : 0), h.y - (s >> 1) + yy, '#ff8fa3', a)));
     }
+    // 깰 때 머리 위 !(목록) ?(만드는 중 줄). 1.2초 뒤 사라짐
+    if (st.mark && t - st.markAt < 12) MARK[st.mark].forEach((row, yy) => [...row].forEach((c, xx) => c === '#' && px(24 + xx, -8 + yy - (t - st.markAt < 2 ? 1 : 0), '#f2efe8')));
     // z: 3개가 시차를 두고 오른쪽 위로 1도트씩
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 3 && !st.awake; i++) {
       const s = (t + i * 12) % 36; if (s >= 18) continue;
       const a = s < 12 ? 0.6 : 0.6 * (18 - s) / 6, zx = 30 + (s >> 2), zy = -4 - (s >> 1);
       Z.forEach((row, yy) => [...row].forEach((c, xx) => c === '#' && px(zx + xx, zy + yy, '#f2efe8', a)));
@@ -107,10 +124,33 @@
       at(peak, () => { st.popAt = st.t; st.noBubbleUntil = st.t - st.t % BREATH + BREATH * 2; acts.twitch(); });
     },
   };
+  // 늘 자고, 가끔 잠깐만 눈을 떴다 감는다(실눈 뜨기). 뜬 동안 눈은 커서 쪽으로 1도트
+  const peek = (mark, ticks) => {
+    if (!st.awake) { st.awake = 1; st.popAt = st.t; acts.twitch(); }
+    if (mark) { st.mark = mark; st.markAt = st.t; }
+    st.sleepAt = Math.max(st.sleepAt, st.t + ticks);
+  };
+  const sleep = () => {
+    st.awake = 0; st.look = 0;
+    st.noBubbleUntil = st.t - st.t % BREATH + BREATH * 2;
+  };
+  // 목록 줄에 새로 올리면 머리 위에 !(??? 줄은 ?)를 띄우며 잠깐 눈을 뜬다
+  let row = null;
+  document.addEventListener('mouseover', e => {
+    const tr = e.target.closest && e.target.closest('tbody tr');
+    if (tr === row) return;
+    row = tr;
+    if (tr) peek(tr.classList.contains('next') ? '?' : '!', 10);
+  });
+  document.addEventListener('mousemove', e => {
+    const b = cv.getBoundingClientRect();
+    st.look = e.clientX < b.left + b.width * 0.2 ? -1 : e.clientX > b.left + b.width * 0.5 ? 1 : 0;
+  });
   // 누르면: 움찔(몸 1도트 튐 + 귀·앞발 + 풍선 팡). 빠르게 세 번이면 뒤척이다 하트
   let taps = [];
   cv.addEventListener('click', () => {
     const now = st.t;
+    peek('', 10);
     taps = taps.filter(x => now - x < 15).concat(now);
     st.gy = -1; st.pawL = st.pawR = 1;
     at(1, () => { st.gy = 0; st.pawL = st.pawR = 0; });
@@ -121,18 +161,21 @@
     if (taps.length >= 3) {
       taps = [];
       [1, -1, 1, -1, 0].forEach((v, i) => at(2 + i, () => st.gx = v));
+      peek('', 22); st.happyUntil = st.t + 22;
       at(7, () => st.hearts.push({ t: st.t, x: 26 + (Math.random() * 6 | 0), y: -1 }));
       at(10, () => st.hearts.push({ t: st.t, x: 16 + (Math.random() * 6 | 0), y: 1 }));
     }
     frame();
   });
   const pool = ['twitch', 'twitch', 'paddle', 'paddle', 'pop'];
-  let next = 30;
+  let next = 30, nextPeek = 200; // 실눈은 처음 20초 뒤, 그다음 25~50초마다
   setInterval(() => {
     if (document.hidden) return;
     st.t++;
     for (let i = queue.length - 1; i >= 0; i--) if (queue[i][0] <= st.t) queue.splice(i, 1)[0][1]();
     if (st.t >= next) { acts[pool[Math.random() * pool.length | 0]](); next = st.t + 30 + (Math.random() * 50 | 0); }
+    if (st.awake && st.t >= st.sleepAt) sleep();
+    if (st.t >= nextPeek) { peek('', 8); nextPeek = st.t + 250 + (Math.random() * 250 | 0); }
     frame();
   }, TICK);
 })();

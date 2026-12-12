@@ -89,8 +89,9 @@
   .sort { display: inline-flex; align-items: center; gap: 4px; padding: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
   .sort:hover { color: #f2efe8; }
   .sort span { font-size: 12px; }
-  .intro { margin: -28px 0 36px; color: var(--dim); font-size: 14px; }
-  @media (max-width: 720px) { .intro { margin: -18px 0 24px; } }
+  /* 다음 작품 자리(???): 흐린 이름 + 빈 점선 아이콘 */
+  tr.next td.name b, tr.next td.ep b { color: var(--dim); }
+  tr.next .icon { box-sizing: border-box; background: none; box-shadow: none; border: 1px dashed var(--line); }
 </style>
 <!-- Google 애널리틱스(스튜디오 전체 한 속성) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JWCYCQEGQM"></script>
@@ -107,13 +108,13 @@
     <span>한국어</span>
   </a>
 </header>
-<p class="intro">작은 게임과 도구를 만듭니다.</p>
 <!-- apps:start — 아래 줄은 tools/build.mjs가 apps.json으로 쓴다. 손대지 말고 apps.json을 고친 뒤 다시 돌린다 -->
 <table>
 <thead><tr><th aria-sort="descending"><button type="button" class="sort">No.<span aria-hidden="true">↓</span></button></th><th>이름</th><th>플랫폼</th><th></th></tr></thead>
 <tbody id="apps">
+<tr class="next"><td class="ep"><span>No.</span><b>007</b></td><td class="name"><div class="app"><span class="icon"></span><div><b>???</b></div></div></td><td class="plats"></td><td class="links"></td></tr>
 <tr><td class="ep"><span>No.</span><b>006</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/coffee-ddakji.png" alt="" width="36" height="36" loading="lazy"></span><div><b>커피딱지</b><small>오늘 커피는 누가 쏠까?</small></div></div><span class="mobile"><a class="chip platform link" href="/ko/coffee-ddakji/">Web ↗</a><a class="doc" href="/ko/coffee-ddakji/privacy.html">개인정보 처리방침</a></span></td><td class="plats"><a class="chip platform link" href="/ko/coffee-ddakji/">Web ↗</a></td><td class="links"><a class="doc" href="/ko/coffee-ddakji/privacy.html">개인정보 처리방침</a></td></tr>
-<tr><td class="ep"><span>No.</span><b>005</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/psychic-bricks.png" alt="" width="36" height="36" loading="lazy"></span><div><b>초능력 벽돌깨기</b><small>벽돌을 부숴라</small></div></div><span class="mobile"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a><a class="doc" href="/ko/psychic-bricks/">지원</a><a class="doc" href="/ko/psychic-bricks/privacy.html">개인정보 처리방침</a></span></td><td class="plats"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a></td><td class="links"><a class="doc" href="/ko/psychic-bricks/">지원</a><a class="doc" href="/ko/psychic-bricks/privacy.html">개인정보 처리방침</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>005</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/psychic-bricks.png" alt="" width="36" height="36" loading="lazy"></span><div><b>초능력 벽돌깨기</b><small>벽돌을 부숴라</small></div></div><span class="mobile"><a class="chip platform link" href="https://apps.apple.com/kr/app/id6840018626">iOS ↗</a><a class="doc" href="/ko/psychic-bricks/">지원</a><a class="doc" href="/ko/psychic-bricks/privacy.html">개인정보 처리방침</a></span></td><td class="plats"><a class="chip platform link" href="https://apps.apple.com/kr/app/id6840018626">iOS ↗</a></td><td class="links"><a class="doc" href="/ko/psychic-bricks/">지원</a><a class="doc" href="/ko/psychic-bricks/privacy.html">개인정보 처리방침</a></td></tr>
 <tr><td class="ep"><span>No.</span><b>004</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/dodgebug.png" alt="" width="36" height="36" loading="lazy"></span><div><b>피해라 무당벌레</b><small>끌어서 피하는 무당벌레</small></div></div><span class="mobile"><span class="chip platform off" title="준비 중">iOS</span><a class="doc" href="/ko/dodgebug/">지원</a><a class="doc" href="/ko/dodgebug/privacy.html">개인정보 처리방침</a></span></td><td class="plats"><span class="chip platform off" title="준비 중">iOS</span></td><td class="links"><a class="doc" href="/ko/dodgebug/">지원</a><a class="doc" href="/ko/dodgebug/privacy.html">개인정보 처리방침</a></td></tr>
 <tr><td class="ep"><span>No.</span><b>003</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/third-rate-swordsman.png" alt="" width="36" height="36" loading="lazy"></span><div><b>삼류검객</b><small>베고 버티고 경지를 넘어라</small></div></div><span class="mobile"><span class="chip platform off" title="준비 중">iOS</span><a class="doc" href="/ko/third-rate-swordsman/">지원</a><a class="doc" href="/ko/third-rate-swordsman/privacy.html">개인정보 처리방침</a></span></td><td class="plats"><span class="chip platform off" title="준비 중">iOS</span></td><td class="links"><a class="doc" href="/ko/third-rate-swordsman/">지원</a><a class="doc" href="/ko/third-rate-swordsman/privacy.html">개인정보 처리방침</a></td></tr>
 <tr><td class="ep"><span>No.</span><b>002</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/latara.png" alt="" width="36" height="36" loading="lazy"></span><div><b>라타라</b><small>내 인생을 한 장에</small></div></div><span class="mobile"><a class="chip platform link" href="https://life-timeline.com">Web ↗</a></span></td><td class="plats"><a class="chip platform link" href="https://life-timeline.com">Web ↗</a></td><td class="links"></td></tr>

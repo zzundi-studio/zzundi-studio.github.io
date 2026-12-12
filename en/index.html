@@ -89,8 +89,9 @@
   .sort { display: inline-flex; align-items: center; gap: 4px; padding: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
   .sort:hover { color: #f2efe8; }
   .sort span { font-size: 12px; }
-  .intro { margin: -28px 0 36px; color: var(--dim); font-size: 14px; }
-  @media (max-width: 720px) { .intro { margin: -18px 0 24px; } }
+  /* 다음 작품 자리(???): 흐린 이름 + 빈 점선 아이콘 */
+  tr.next td.name b, tr.next td.ep b { color: var(--dim); }
+  tr.next .icon { box-sizing: border-box; background: none; box-shadow: none; border: 1px dashed var(--line); }
 </style>
 <!-- Google 애널리틱스(스튜디오 전체 한 속성) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JWCYCQEGQM"></script>
@@ -107,11 +108,11 @@
     <span>English</span>
   </a>
 </header>
-<p class="intro">We make small games and tools.</p>
 <!-- apps:start — 아래 줄은 tools/build.mjs가 apps.json으로 쓴다. 손대지 말고 apps.json을 고친 뒤 다시 돌린다 -->
 <table>
 <thead><tr><th aria-sort="descending"><button type="button" class="sort">No.<span aria-hidden="true">↓</span></button></th><th>Name</th><th>Platform</th><th></th></tr></thead>
 <tbody id="apps">
+<tr class="next"><td class="ep"><span>No.</span><b>007</b></td><td class="name"><div class="app"><span class="icon"></span><div><b>???</b></div></div></td><td class="plats"></td><td class="links"></td></tr>
 <tr><td class="ep"><span>No.</span><b>006</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/coffee-ddakji.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Coffee Ddakji</b><small>Who buys coffee today?</small></div></div><span class="mobile"><a class="chip platform link" href="/en/coffee-ddakji/">Web ↗</a><a class="doc" href="/en/coffee-ddakji/privacy.html">Privacy Policy</a></span></td><td class="plats"><a class="chip platform link" href="/en/coffee-ddakji/">Web ↗</a></td><td class="links"><a class="doc" href="/en/coffee-ddakji/privacy.html">Privacy Policy</a></td></tr>
 <tr><td class="ep"><span>No.</span><b>005</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/psychic-bricks.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Psychic Bricks</b><small>Break the bricks</small></div></div><span class="mobile"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a><a class="doc" href="/en/psychic-bricks/">Support</a><a class="doc" href="/en/psychic-bricks/privacy.html">Privacy Policy</a></span></td><td class="plats"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a></td><td class="links"><a class="doc" href="/en/psychic-bricks/">Support</a><a class="doc" href="/en/psychic-bricks/privacy.html">Privacy Policy</a></td></tr>
 <tr><td class="ep"><span>No.</span><b>004</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/dodgebug.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Dodge, Ladybug!</b><small>Drag to dodge, little ladybug</small></div></div><span class="mobile"><span class="chip platform off" title="Coming soon">iOS</span><a class="doc" href="/en/dodgebug/">Support</a><a class="doc" href="/en/dodgebug/privacy.html">Privacy Policy</a></span></td><td class="plats"><span class="chip platform off" title="Coming soon">iOS</span></td><td class="links"><a class="doc" href="/en/dodgebug/">Support</a><a class="doc" href="/en/dodgebug/privacy.html">Privacy Policy</a></td></tr>

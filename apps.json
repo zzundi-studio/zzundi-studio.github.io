@@ -2,7 +2,7 @@
   "studio": {
     "name": "ZZUNDI Studio",
     "email": "zzundi.studio@gmail.com",
-    "site": "https://zzundi-studio.github.io"
+    "site": "https://zzundi.studio"
   },
   "apps": [
     {
@@ -18,7 +18,7 @@
       },
       "status": "live",
       "platforms": {
-        "web": "https://meta-tft.com"
+        "web": "https://tft.zzundi.studio"
       },
       "icon": "/icons/meta-tft.png"
     },
@@ -35,7 +35,7 @@
       },
       "status": "live",
       "platforms": {
-        "web": "https://life-timeline.com"
+        "web": "https://latara.zzundi.studio"
       },
       "icon": "/icons/latara.png"
     },
@@ -116,7 +116,7 @@
       "status": "live",
       "privacy": "/coffee-ddakji/privacy.html",
       "platforms": {
-        "web": "/coffee-ddakji/"
+        "web": "https://ddakji.zzundi.studio/"
       },
       "icon": "/icons/coffee-ddakji.png"
     }

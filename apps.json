@@ -10,11 +10,21 @@
       "slug": "meta-tft",
       "name": {
         "ko": "Meta-TFT",
-        "en": "Meta-TFT"
+        "en": "Meta-TFT",
+        "ja": "Meta-TFT",
+        "zh-cn": "Meta-TFT",
+        "zh-tw": "Meta-TFT",
+        "es": "Meta-TFT",
+        "pt": "Meta-TFT"
       },
       "tagline": {
         "ko": "심플하고 빠른 TFT 통계",
-        "en": "Simple, fast TFT stats"
+        "en": "Simple, fast TFT stats",
+        "ja": "シンプルで速いTFT統計",
+        "zh-cn": "简洁快速的 TFT 统计",
+        "zh-tw": "簡潔快速的 TFT 統計",
+        "es": "Estadísticas de TFT simples y rápidas",
+        "pt": "Estatísticas de TFT simples e rápidas"
       },
       "status": "live",
       "platforms": {
@@ -27,11 +37,21 @@
       "slug": "latara",
       "name": {
         "ko": "라타라",
-        "en": "LATARA"
+        "en": "LATARA",
+        "ja": "LATARA",
+        "zh-cn": "LATARA",
+        "zh-tw": "LATARA",
+        "es": "LATARA",
+        "pt": "LATARA"
       },
       "tagline": {
         "ko": "내 인생을 한 장에",
-        "en": "Your life on one page"
+        "en": "Your life on one page",
+        "ja": "人生を一枚に",
+        "zh-cn": "把人生放在一页上",
+        "zh-tw": "把人生放在一頁上",
+        "es": "Tu vida en una página",
+        "pt": "Sua vida em uma página"
       },
       "status": "live",
       "platforms": {
@@ -44,11 +64,21 @@
       "slug": "third-rate-swordsman",
       "name": {
         "ko": "삼류검객",
-        "en": "Third-Rate Swordsman"
+        "en": "Third-Rate Swordsman",
+        "ja": "三流剣客",
+        "zh-cn": "三流剑客",
+        "zh-tw": "三流劍客",
+        "es": "Third-Rate Swordsman",
+        "pt": "Third-Rate Swordsman"
       },
       "tagline": {
         "ko": "베고 버티고 경지를 넘어라",
-        "en": "A wuxia pixel survivor"
+        "en": "A wuxia pixel survivor",
+        "ja": "剣一本で境地を越えろ",
+        "zh-cn": "一把剑，突破境界",
+        "zh-tw": "一把劍，突破境界",
+        "es": "Supervivencia wuxia en píxeles",
+        "pt": "Sobrevivência wuxia em pixels"
       },
       "status": "in-review",
       "appStoreId": "6827106700",
@@ -65,11 +95,21 @@
       "slug": "dodgebug",
       "name": {
         "ko": "피해라 무당벌레",
-        "en": "Dodge, Ladybug!"
+        "en": "Dodge, Ladybug!",
+        "ja": "よけろ！てんとう虫",
+        "zh-cn": "瓢虫快躲！",
+        "zh-tw": "瓢蟲快躲！",
+        "es": "Dodge, Ladybug!",
+        "pt": "Dodge, Ladybug!"
       },
       "tagline": {
         "ko": "끌어서 피하는 무당벌레",
-        "en": "Drag to dodge, little ladybug"
+        "en": "Drag to dodge, little ladybug",
+        "ja": "ギリギリかすめて花粉をはじけ",
+        "zh-cn": "贴身擦过，引爆花粉",
+        "zh-tw": "貼身擦過，引爆花粉",
+        "es": "Arrastra y esquiva, pequeña mariquita",
+        "pt": "Arraste e desvie, joaninha"
       },
       "status": "in-review",
       "appStoreId": "6823127350",
@@ -86,11 +126,21 @@
       "slug": "psychic-bricks",
       "name": {
         "ko": "초능력 벽돌깨기",
-        "en": "Psychic Bricks"
+        "en": "Psychic Bricks",
+        "ja": "超能力ブロック崩し",
+        "zh-cn": "超能力打砖块",
+        "zh-tw": "超能力打磚塊",
+        "es": "Psychic Bricks",
+        "pt": "Psychic Bricks"
       },
       "tagline": {
         "ko": "벽돌을 부숴라",
-        "en": "Break the bricks"
+        "en": "Break the bricks",
+        "ja": "12の超能力、指一本のブロック崩し",
+        "zh-cn": "12 种超能力，单指打砖块",
+        "zh-tw": "12 種超能力，單指打磚塊",
+        "es": "Rompe los ladrillos",
+        "pt": "Quebre os tijolos"
       },
       "status": "live",
       "appStoreId": "6840018626",
@@ -107,11 +157,21 @@
       "slug": "coffee-ddakji",
       "name": {
         "ko": "커피딱지",
-        "en": "Coffee Ddakji"
+        "en": "Coffee Ddakji",
+        "ja": "コーヒーめんこ",
+        "zh-cn": "咖啡拍卡",
+        "zh-tw": "咖啡拍卡",
+        "es": "Coffee Ddakji",
+        "pt": "Coffee Ddakji"
       },
       "tagline": {
         "ko": "오늘 커피는 누가 쏠까?",
-        "en": "Who buys coffee today?"
+        "en": "Who buys coffee today?",
+        "ja": "今日のコーヒーは誰のおごり？",
+        "zh-cn": "今天的咖啡谁请？",
+        "zh-tw": "今天的咖啡誰請？",
+        "es": "¿Quién paga el café hoy?",
+        "pt": "Quem paga o café hoje?"
       },
       "status": "live",
       "privacy": "/coffee-ddakji/privacy.html",

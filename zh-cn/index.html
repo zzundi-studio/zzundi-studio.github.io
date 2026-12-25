@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-8332557045588951">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZZUNDI Studio</title>
+<link rel="canonical" href="https://zzundi.studio/zh-cn/">
+<link rel="alternate" hreflang="en" href="https://zzundi.studio/en/">
+<link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/">
+<link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/">
+<link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/">
+<link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/">
+<link rel="alternate" hreflang="es" href="https://zzundi.studio/es/">
+<link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/">
+<link rel="alternate" hreflang="x-default" href="https://zzundi.studio/en/">
+<meta name="description" content="ZZUNDI Studio — 小游戏和小工具。">
+<meta property="og:title" content="ZZUNDI Studio">
+<meta property="og:description" content="小游戏和小工具。">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1a1433">
+<meta property="og:site_name" content="ZZUNDI Studio">
+<meta property="og:image" content="https://zzundi.studio/og.jpg">
+<style>
+  :root { color-scheme: dark; --line: rgba(128,128,128,0.22); --dim: rgba(128,128,128,0.95); --chip: rgba(128,128,128,0.14); --accent: #f9a568; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #1a1433; color: #f2efe8; }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  main { max-width: 920px; margin: 0 auto; padding: 56px 20px 80px; }
+  h1 { font-size: 22px; letter-spacing: 0.12em; margin: 0 0 28px; font-weight: 800; }
+  /* 표: 얇은 선 + 넉넉한 행, 번호·칩은 고정폭 글꼴로 인덱스 느낌 */
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 18px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { padding: 0 12px 10px; font-size: 11px; font-weight: 600; line-height: 1; color: var(--dim); letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
+  td.ep { width: 4.5em; white-space: nowrap; font-size: 13px; line-height: 1.5; font-variant-numeric: tabular-nums; color: var(--dim); padding-top: 28px; }
+  td.ep span { opacity: .55; }
+  td.name { min-width: 14em; }
+  .app { display: flex; gap: 12px; align-items: center; }
+  .app > div { min-width: 0; }
+  /* iOS 앱 아이콘 비율: 모서리 반경 ≈ 한 변의 22.5% */
+  .icon { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; overflow: hidden; background: linear-gradient(150deg, #2e2559, #201941); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 4px 12px rgba(0, 0, 0, 0.25); font: 800 15px/1 inherit; color: rgba(242, 239, 232, 0.35); }
+  .icon img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  td.name b { display: block; font-weight: 700; font-size: 16px; line-height: 1.3; }
+  td.name small { display: block; color: var(--dim); margin-top: 2px; font-size: 12.5px; line-height: 1.4; }
+  td.plats { width: 1%; white-space: nowrap; padding-top: 26px; }
+  .chip { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 8px; border-radius: 6px; margin: 0 4px 4px 0; white-space: nowrap; }
+  .chip.platform { background: #f2efe8; color: #1a1433; font-weight: 700; }
+  .chip.platform.link { text-decoration: none; }
+  .chip.platform.link:hover { outline: 2px solid currentColor; outline-offset: 1px; }
+  .chip.platform.off { background: transparent; color: var(--dim); border: 1px dashed var(--line); font-weight: 600; }
+  td.links { width: 1%; white-space: nowrap; text-align: right; padding-top: 26px; }
+  a.doc { display: inline-block; font-size: 12px; line-height: 1; padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; margin: 0 0 6px 6px; color: inherit; text-decoration: none; transition: color .15s, border-color .15s; }
+  a.doc:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  tbody tr { transition: background .15s; }
+  tbody tr:hover { background: rgba(255, 255, 255, 0.03); }
+  tbody tr:hover td.ep { box-shadow: inset 2px 0 var(--accent); }
+  tbody tr:hover td.ep b { color: var(--accent); }
+  td.ep b { font-weight: 600; color: #f2efe8; transition: color .15s; }
+  footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 44px; font-size: 12px; color: var(--dim); }
+  .dog { display: block; flex: none; width: 68px; margin: 0 0 -3px -5px; image-rendering: pixelated; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  footer a { color: inherit; }
+  footer a:hover { color: var(--accent); text-decoration: none; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 44px; }
+  header h1 { margin: 0; white-space: nowrap; letter-spacing: 0.04em; }
+  header .brand { display: flex; align-items: flex-end; gap: 10px; min-width: 0; }
+  header h1 { padding-bottom: 3px; }
+  body { min-width: 320px; }
+  .lang-btn { text-decoration: none; }
+  .lang-btn:hover { text-decoration: none; }
+  .lang-btn { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 10px; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; border-radius: 10px; border: 1px solid transparent; background: none; color: var(--dim); cursor: pointer; transition: color .15s, background .15s, border-color .15s; }
+  .lang-btn:hover { color: #f2efe8; border-color: var(--line); background: rgba(255, 255, 255, 0.04); }
+  @media (max-width: 720px) {
+    main { padding: 36px 16px 56px; }
+    header { margin-bottom: 32px; gap: 8px; }
+    .lang-btn { padding: 0 4px; margin-right: -4px; gap: 5px; }
+    footer { margin-top: 32px; }
+    header h1 { font-size: 18px; }
+    header { gap: 8px; }
+    header .brand { gap: 6px; }
+    th:nth-child(3), th:nth-child(4), td.plats, td.links { display: none; }
+    td.name .mobile { display: flex; flex-wrap: wrap; align-items: center; margin: 10px 0 0 42px; }
+    td.name .mobile a.doc { margin: 0 6px 6px 0; }
+    td.ep { width: 3.4em; font-size: 12px; padding-top: 26px; }
+    .chip { font-size: 11px; padding: 5px 7px; }
+    .chip.link { border: 1px solid var(--line); text-decoration: none; }
+    th, td { padding: 16px 6px; }
+    th { padding: 0 6px 10px; }
+    td.name b { font-size: 15px; }
+    .app { gap: 10px; }
+    .icon { width: 32px; height: 32px; border-radius: 7px; font-size: 13px; }
+  }
+  .mobile { display: none; }
+  .sort { display: inline-flex; align-items: center; gap: 4px; padding: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  .sort:hover { color: #f2efe8; }
+  .sort span { font-size: 12px; }
+  /* 다음 작품 자리(???): 흐린 이름 + 빈 점선 아이콘 */
+  tr.next td.name b, tr.next td.ep b { color: var(--dim); }
+  tr.next .icon { box-sizing: border-box; background: none; box-shadow: none; border: 1px dashed var(--line); }
+</style>
+<!-- Google 애널리틱스(스튜디오 전체 한 속성) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JWCYCQEGQM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JWCYCQEGQM');</script>
+<!-- 애드센스 자동 광고 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8332557045588951" crossorigin="anonymous"></script>
+</head>
+<body><main>
+<header>
+  <div class="brand"><canvas class="dog" width="68" height="44" aria-hidden="true"></canvas><h1>ZZUNDI Studio</h1></div>
+  <!-- 다른 언어의 같은 페이지로 간다. 옆 글자는 지금 언어 -->
+  <a class="lang-btn" id="lang" data-lang-switch href="/en/" aria-label="选择语言">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+    <span>简体中文</span>
+  </a>
+</header>
+<!-- apps:start — 아래 줄은 tools/build.mjs가 apps.json으로 쓴다. 손대지 말고 apps.json을 고친 뒤 다시 돌린다 -->
+<table>
+<thead><tr><th aria-sort="descending"><button type="button" class="sort">No.<span aria-hidden="true">↓</span></button></th><th>名称</th><th>平台</th><th></th></tr></thead>
+<tbody id="apps">
+<tr class="next"><td class="ep"><span>No.</span><b>007</b></td><td class="name"><div class="app"><span class="icon"></span><div><b>???</b></div></div></td><td class="plats"></td><td class="links"></td></tr>
+<tr><td class="ep"><span>No.</span><b>006</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/coffee-ddakji.png" alt="" width="36" height="36" loading="lazy"></span><div><b>咖啡拍卡</b><small>今天的咖啡谁请？</small></div></div><span class="mobile"><a class="chip platform link" href="https://ddakji.zzundi.studio/">Web ↗</a><a class="doc" href="/zh-cn/coffee-ddakji/privacy.html">隐私政策</a></span></td><td class="plats"><a class="chip platform link" href="https://ddakji.zzundi.studio/">Web ↗</a></td><td class="links"><a class="doc" href="/zh-cn/coffee-ddakji/privacy.html">隐私政策</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>005</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/psychic-bricks.png" alt="" width="36" height="36" loading="lazy"></span><div><b>超能力打砖块</b><small>12 种超能力，单指打砖块</small></div></div><span class="mobile"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a><a class="doc" href="/zh-cn/psychic-bricks/">支持</a><a class="doc" href="/zh-cn/psychic-bricks/privacy.html">隐私政策</a></span></td><td class="plats"><a class="chip platform link" href="https://apps.apple.com/app/id6840018626">iOS ↗</a></td><td class="links"><a class="doc" href="/zh-cn/psychic-bricks/">支持</a><a class="doc" href="/zh-cn/psychic-bricks/privacy.html">隐私政策</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>004</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/dodgebug.png" alt="" width="36" height="36" loading="lazy"></span><div><b>瓢虫快躲！</b><small>贴身擦过，引爆花粉</small></div></div><span class="mobile"><span class="chip platform off" title="即将推出">iOS</span><a class="doc" href="/zh-cn/dodgebug/">支持</a><a class="doc" href="/zh-cn/dodgebug/privacy.html">隐私政策</a></span></td><td class="plats"><span class="chip platform off" title="即将推出">iOS</span></td><td class="links"><a class="doc" href="/zh-cn/dodgebug/">支持</a><a class="doc" href="/zh-cn/dodgebug/privacy.html">隐私政策</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>003</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/third-rate-swordsman.png" alt="" width="36" height="36" loading="lazy"></span><div><b>三流剑客</b><small>一把剑，突破境界</small></div></div><span class="mobile"><span class="chip platform off" title="即将推出">iOS</span><a class="doc" href="/zh-cn/third-rate-swordsman/">支持</a><a class="doc" href="/zh-cn/third-rate-swordsman/privacy.html">隐私政策</a></span></td><td class="plats"><span class="chip platform off" title="即将推出">iOS</span></td><td class="links"><a class="doc" href="/zh-cn/third-rate-swordsman/">支持</a><a class="doc" href="/zh-cn/third-rate-swordsman/privacy.html">隐私政策</a></td></tr>
+<tr><td class="ep"><span>No.</span><b>002</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/latara.png" alt="" width="36" height="36" loading="lazy"></span><div><b>LATARA</b><small>把人生放在一页上</small></div></div><span class="mobile"><a class="chip platform link" href="https://latara.zzundi.studio">Web ↗</a></span></td><td class="plats"><a class="chip platform link" href="https://latara.zzundi.studio">Web ↗</a></td><td class="links"></td></tr>
+<tr><td class="ep"><span>No.</span><b>001</b></td><td class="name"><div class="app"><span class="icon"><img src="/icons/meta-tft.png" alt="" width="36" height="36" loading="lazy"></span><div><b>Meta-TFT</b><small>简洁快速的 TFT 统计</small></div></div><span class="mobile"><a class="chip platform link" href="https://tft.zzundi.studio">Web ↗</a></span></td><td class="plats"><a class="chip platform link" href="https://tft.zzundi.studio">Web ↗</a></td><td class="links"></td></tr>
+</tbody>
+</table>
+<!-- apps:end -->
+<footer><span>© 2026 · <a href="mailto:zzundi.studio@gmail.com">zzundi.studio@gmail.com</a></span><a href="/zh-cn/privacy.html">隐私政策</a></footer>
+<script>
+// No. 정렬: 처음엔 최신순으로 그려져 있고, 누르면 줄 순서만 뒤집는다
+document.querySelector('.sort').onclick = e => {
+  const th = e.currentTarget.parentElement;
+  const desc = th.getAttribute('aria-sort') !== 'descending';
+  th.setAttribute('aria-sort', desc ? 'descending' : 'ascending');
+  e.currentTarget.querySelector('span').textContent = desc ? '↓' : '↑';
+  const tbody = document.getElementById('apps');
+  [...tbody.rows].reverse().forEach(r => tbody.appendChild(r));
+};
+</script>
+<script src="/lang.js"></script>
+<script src="/dog.js"></script>
+</main></body>
+</html>

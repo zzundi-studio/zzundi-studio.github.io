@@ -4,90 +4,630 @@
     <loc>https://zzundi.studio/en/coffee-ddakji/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/coffee-ddakji/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/coffee-ddakji/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/coffee-ddakji/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/coffee-ddakji/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/coffee-ddakji/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/coffee-ddakji/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/coffee-ddakji/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/coffee-ddakji/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/coffee-ddakji/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/coffee-ddakji/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/coffee-ddakji/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/coffee-ddakji/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/coffee-ddakji/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/coffee-ddakji/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/dodgebug/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/dodgebug/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/dodgebug/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/dodgebug/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/dodgebug/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/dodgebug/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/dodgebug/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/dodgebug/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/dodgebug/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/dodgebug/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/dodgebug/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/dodgebug/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/dodgebug/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/dodgebug/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/dodgebug/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/dodgebug/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/psychic-bricks/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/psychic-bricks/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/psychic-bricks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/psychic-bricks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/psychic-bricks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/psychic-bricks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/psychic-bricks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/psychic-bricks/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/psychic-bricks/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/psychic-bricks/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/psychic-bricks/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/psychic-bricks/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/psychic-bricks/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/psychic-bricks/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/psychic-bricks/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/psychic-bricks/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/third-rate-swordsman/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/third-rate-swordsman/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/third-rate-swordsman/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/third-rate-swordsman/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/third-rate-swordsman/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/third-rate-swordsman/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/third-rate-swordsman/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/"/>
   </url>
   <url>
     <loc>https://zzundi.studio/en/third-rate-swordsman/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/privacy.html"/>
   </url>
   <url>
     <loc>https://zzundi.studio/ko/third-rate-swordsman/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/ja/third-rate-swordsman/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/es/third-rate-swordsman/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zzundi.studio/pt/third-rate-swordsman/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zzundi.studio/en/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zzundi.studio/ko/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://zzundi.studio/ja/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-cn" href="https://zzundi.studio/zh-cn/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="https://zzundi.studio/zh-tw/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zzundi.studio/es/third-rate-swordsman/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zzundi.studio/pt/third-rate-swordsman/privacy.html"/>
   </url>
 </urlset>
